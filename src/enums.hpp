@@ -25,6 +25,7 @@ enum class Action {
     GravityToggle = 15,
     ReverseToggle = 16,
     PortalsToggle = 17,
+    NoclipToggle = 18,
 };
 
 }
