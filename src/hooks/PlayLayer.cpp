@@ -34,6 +34,13 @@ HookPlayLayer* HookPlayLayer::get() {
     return static_cast<HookPlayLayer*>(GameManager::get()->m_playLayer);
 }
 
+void HookPlayLayer::destroyPlayer(PlayerObject* p0, GameObject* p1) {
+    if (m_fields->m_noclipEnabled) {
+        return;
+    }
+    PlayLayer::destroyPlayer(p0, p1);
+}
+
 void HookPlayLayer::performActionsOnPlayer(std::span<Action> actions) {
     for(const auto& action : actions) {
         performActionOnPlayer(action);
