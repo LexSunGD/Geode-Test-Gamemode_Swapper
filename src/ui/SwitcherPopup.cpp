@@ -67,7 +67,8 @@ bool SwitcherPopup::init() {
         createMiscToggler("sizeOn.png"_spr,    "sizeOff.png"_spr,    14),
         createMiscToggler("gravOn.png"_spr,    "gravOff.png"_spr,    15),
         createMiscToggler("reverseOn.png"_spr, "reverseOff.png"_spr, 16),
-        createMiscToggler("portalOn.png"_spr,  "portalOff.png"_spr,  17)
+        createMiscToggler("portalOn.png"_spr,  "portalOff.png"_spr,  17),
+        createMiscToggler("noclipOn.png"_spr,  "noclipOff.png"_spr,  18)
     };
 
     for(const auto& btn : m_gamemodeBtns) {
@@ -153,6 +154,7 @@ geode::Ref<CCMenuItemToggler> SwitcherPopup::createMiscToggler(const char* sprit
         case 15: ret->toggle(HookPlayLayer::get()->m_player1->m_isUpsideDown); break;
         case 16: ret->toggle(HookPlayLayer::get()->m_player1->m_isGoingLeft); break;
         case 17: ret->toggle(HookPlayLayer::get()->m_fields->m_portalsEnabled); break;
+        case 18: ret->toggle(HookPlayLayer::get()->m_fields->m_noclipEnabled); break;
         default: ret->toggle(false); break;
     }
     return ret;
