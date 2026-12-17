@@ -132,6 +132,10 @@ void HookPlayLayer::performActionOnPlayer(Action action) {
             m_fields->m_portalsEnabled = !m_fields->m_portalsEnabled;
             break;
         }
+        case NoclipToggle: {
+            m_fields->m_noclipEnabled = !m_fields->m_noclipEnabled;
+            break;
+        }
 
         default:
             break;
