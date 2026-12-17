@@ -9,20 +9,20 @@ namespace switcher {
         void customSetup() {
             PauseLayer::customSetup();
 
-            auto rightMenu = typeinfo_cast<CCMenu*>(m_mainLayer->getChildByID("right-button-menu"));
-            if(!rightMenu) {
-                log::error("right-button-menu not found!");
+            auto leftMenu = typeinfo_cast<CCMenu*>(m_mainLayer->getChildByID("left-button-menu"));
+            if(!leftMenu) {
+                log::error("left-button-menu not found!");
                 return;
             }
 
-            auto button = CCMenuItemExt::createSpriteExtraWithFrameName("GJ_editModeBtn_001.png", 0.62f, [=](CCObject*) {
+            auto button = CCMenuItemExt::createSpriteExtraWithFrameName("GJ_editModeBtn_001.png", 0.575f, [=](CCObject*) {
                 switcher::SwitcherPopup::create()->show();
             });
 
             button->setID("gamemode-editor-button"_spr);
 
-            rightMenu->addChild(button);
-            rightMenu->updateLayout();
+            leftMenu->addChild(button);
+            leftMenu->updateLayout();
         }
     };
 }
