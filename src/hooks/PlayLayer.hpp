@@ -25,6 +25,8 @@ struct HookPlayLayer : geode::Modify<HookPlayLayer, PlayLayer> {
     void performActionsOnPlayer(std::span<Action> actions);
     inline void performActionOnPlayer(Action action);
 
+    void destroyPlayer(PlayerObject* p0, GameObject* p1);
+
     static HookPlayLayer* get();
 };
 
