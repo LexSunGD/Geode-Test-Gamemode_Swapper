@@ -35,7 +35,7 @@ protected:
     std::vector<geode::Ref<CCMenuItemSpriteExtra>> m_playerBtns = {};
     cocos2d::CCMenu* m_playerMenu = nullptr;
 
-    std::vector<Action> m_actions = {Action::None, Action::None, Action::None, Action::None, Action::None, Action::None, Action::None};
+    std::vector<Action> m_actions = {Action::None, Action::None, Action::None, Action::None, Action::None, Action::None, Action::None, Action::None};
 
     int m_localGamemodeState = 0;
     int m_localSpeedState = 0;
