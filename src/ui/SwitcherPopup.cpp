@@ -19,7 +19,7 @@ bool SwitcherPopup::init() {
     if (!Popup::init(400, 240, "geode.loader/GE_square02.png"))
         return false;
 
-    setTitle("Edit Player", "bigFont.fnt");
+    setTitle("Gamemode Swapper", "bigFont.fnt");
     addCorners(Corner::Blue, Corner::Blue);
 
     auto closeSpr = ButtonSprite::create("OK");
